@@ -1,0 +1,25 @@
+{
+  "n_rows_labelled": 1180,
+  "severe_divergence_rate": 0.1568,
+  "threshold_pct": 40.0,
+  "baseline_logistic": {
+    "cv_auc": 0.8464,
+    "test_auc": 0.9003,
+    "test_accuracy": 0.8856
+  },
+  "improved_random_forest": {
+    "cv_auc": 0.8524,
+    "test_auc": 0.8966,
+    "test_accuracy": 0.8771
+  },
+  "top_features": {
+    "missing_key_items": 0.1434,
+    "bom_lines": 0.12,
+    "lead_pressure": 0.1111,
+    "requested_lead_days": 0.1078,
+    "decision_reply_days": 0.1026,
+    "completeness_score": 0.0688,
+    "suppliers_quoted": 0.0618,
+    "design_revisions": 0.0596
+  }
+}
